@@ -1,0 +1,4 @@
+# 只忽略本地临时产物，仓库自带的 ZRAM.zip / patches 必须提交
+.DS_Store
+kernel_workspace/
+*.log
